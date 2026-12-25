@@ -6,6 +6,9 @@ A Christmas-themed interactive adventure game built with Python. Help Santa deli
 
 ##  About the Game
 
+<img width="1344" height="636" alt="image" src="https://github.com/user-attachments/assets/41aa76c5-baac-4ac7-91be-60f4a257b389" />
+
+
 Santa has caught a terrible cold and needs your help! Travel through a snowy forest, visit different characters, solve mathematical challenges, and deliver all 10 presents.
 
 ### Features
