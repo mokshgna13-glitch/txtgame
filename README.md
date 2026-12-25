@@ -1,2 +1,68 @@
-# txtgame
-Its a text game I made
+#  Christmas Delivery
+
+A Christmas-themed interactive adventure game built with Python. Help Santa deliver 10 presents across a snowy village, solve challenges, collect coins, and complete your Christmas mission!
+
+##  About the Game
+
+Santa has caught a terrible cold and needs your help! Travel through a snowy forest, visit different characters, solve mathematical challenges, and deliver all 10 presents.
+
+### Features
+- Interactive storyline and choices
+- Typewriter-style text animations
+- Glitch text effects
+- 10 unique Christmas deliveries
+- Mathematical challenges
+- Coin collection system
+- Player name customization
+
+##  How to Play
+
+### 1. Download the Game
+- Open the [Releases](../../releases) section.
+- Download `code.py` or the attached game file.
+- Save it to your computer.
+
+### 2. Install Python
+Make sure Python 3 is installed.
+
+Download it from: https://www.python.org/downloads/
+
+### 3. Open the Terminal
+
+Navigate to the folder where you saved the game.
+
+For example:
+
+```powershell
+cd Downloads
+```
+
+### 4. Run the Game
+
+Execute:
+
+```powershell
+py code.py
+```
+
+On some systems, you can use:
+
+```bash
+python code.py
+```
+
+##  Requirements
+
+- Python 3
+- Windows operating system (uses `msvcrt` for keyboard input)
+- Terminal or Command Prompt
+
+##  Have Fun!
+
+Help Santa save Christmas, deliver every present, and collect as many coins as possible!
+
+**Merry Christmas! **
+
+---
+
+Made with Python ❤️
