@@ -63,6 +63,9 @@ Help Santa save Christmas, deliver every present, and collect as many coins as p
 
 **Merry Christmas! **
 
+
+I used AI only for debugging
+
 ---
 
 Made with Python ❤️
