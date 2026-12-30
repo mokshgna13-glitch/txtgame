@@ -20,4 +20,4 @@ Download file from release and play in terminal or enjoy in the web browser itse
 
 ##  AI USAGE
 
-I used AI only for debugging
+I used AI only for debugging and also for integrating puython code in html for browser play
